@@ -1,0 +1,12 @@
+
+{
+  "functions": {
+    "api/chat.ts": {
+      "runtime": "vercel-node@latest"
+    }
+  },
+  "routes": [
+    { "src": "/api/(.*)", "dest": "/api/$1" },
+    { "src": "/(.*)", "dest": "/index.html" }
+  ]
+}
